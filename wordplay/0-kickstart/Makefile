@@ -1,5 +1,5 @@
 CXX := g++
-CXXFLAGS := -Wall -Wextra -std=c++17 -O0
+CXXFLAGS := -Wall -Wextra -std=c++20 -O0
 CPPFLAGS := -Iinclude -MMD -MP
 
 SRC_DIR := src
